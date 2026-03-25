@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/main.css">
+    <title>FastFood - Быстрая доставка пиццы</title>
+</head>
+<body>
+  
+    <header>
+        <div class="header-container">
+            <div class="logo-container">
+            
+                <div class="logo">
+                        <div class="logo-pizz">&#x1F355</div>
+                </div>
+                <div class="company-name">
+                    <h1>FastFood</h1>
+                    <p>Быстрая доставка пиццы</p>
+                </div>
+            </div>
+            
+        
+            <nav>
+                <ul>
+                    <li><a href="#menu">Меню</a></li>
+                    <li><a href="#order">Заказать</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="index.html">На главную</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+   
+    <div class="container">
+        
+        <div class="content-split">
+            <div class="main-content">
+               
+                <section id="banner">
+                    <h2>Доставка свежей пиццы за 30 минут!</h2>
+                    <p>Мы гарантируем быструю доставку горячей и вкусной пиццы прямо к вашей двери. Более 50 видов пиццы на любой вкус!</p>
+                    <img src="img/pizza.jpg" alt="Вкусная пицца" class="pizza-img">
+                    <button onclick="scrollToOrder()">Заказать сейчас</button>
+                </section>
+                
+                <section id="menu">
+                    <h2>Наше меню</h2>
+                    <p>Выберите свою любимую пиццу из нашего разнообразного меню:</p>
+                    
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Пицца</th>
+                                <th>Состав</th>
+                                <th>Размер</th>
+                                <th>Цена</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Пепперони</td>
+                                <td>Пепперони, сыр моцарелла, томатный соус</td>
+                                <td>30 см</td>
+                                <td>450 руб.</td>
+                            </tr>
+                            <tr>
+                                <td>Маргарита</td>
+                                <td>Помидоры, сыр моцарелла, томатный соус, базилик</td>
+                                <td>30 см</td>
+                                <td>390 руб.</td>
+                            </tr>
+                            <tr>
+                                <td>Гавайская</td>
+                                <td>Курица, ананасы, сыр моцарелла, томатный соус</td>
+                                <td>30 см</td>
+                                <td>480 руб.</td>
+                            </tr>
+                            <tr>
+                                <td>Четыре сыра</td>
+                                <td>Моцарелла, пармезан, горгонзола, дор блю</td>
+                                <td>30 см</td>
+                                <td>520 руб.</td>
+                            </tr>
+                            <tr>
+                                <td>Мясная</td>
+                                <td>Ветчина, пепперони, бекон, курица, сыр моцарелла</td>
+                                <td>30 см</td>
+                                <td>550 руб.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+            </div>
+            
+           
+            <div class="sidebar">
+                <section id="order">
+                    <h2>Заказать пиццу</h2>
+                    <p>Заполните форму для заказа:</p>
+                    <div style="margin-top: 20px;">
+                        <div style="margin-bottom: 15px;">
+                            <label for="pizza-select">Выберите пиццу:</label><br>
+                            <select id="pizza-select" class="select">
+                                <option value="pepperoni">Пепперони - 450 руб.</option>
+                                <option value="margarita">Маргарита - 390 руб.</option>
+                                <option value="hawaiian">Гавайская - 480 руб.</option>
+                                <option value="fourcheese">Четыре сыра - 520 руб.</option>
+                                <option value="cheese">Сырная - 530 руб.</option>
+                                <option value="meat">Мясная - 550 руб.</option>
+                            </select>
+                        </div>
+                        <div style="margin-bottom: 15px;">
+                            <label for="address">Адрес доставки:</label><br>
+                            <input type="text" id="address" class="inp" placeholder="Введите адрес доставки">
+                        </div>
+                        <div style="margin-bottom: 15px;">
+                            <label for="phone">Телефон:</label><br>
+                            <input type="tel" id="phone" class="inp" placeholder="+7 (___) ___-__-__">
+                        </div>
+                        <button onclick="placeOrder()">Заказать</button>
+                    </div>
+                </section>
+                
+                <section id="about" style="margin-top: 25px;">
+                    <h2>О нас</h2>
+                    <p>FastFood - это сервис быстрой доставки пиццы, который работает с 2010 года. Мы используем только свежие ингредиенты и готовим каждую пиццу с любовью.</p>
+                    <p>Наша доставка работает круглосуточно, 7 дней в неделю. Среднее время доставки - 30 минут.</p>
+                    <img src="img/pizzza2.jpg" alt="Доставка пиццы" class="pizza-img">
+                </section>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="footer-container">
+            <div>
+                <h3>FastFood</h3>
+                <p>Быстрая доставка пиццы</p>
+            </div>
+            <div>
+                <p>Телефон: +7 (123) 456-78-90</p>
+                <p>Email: fastfood@email.ru</p>
+            </div>
+            <div>
+                <p>© 2026 FastFood.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/imask"></script>
+    <script>
+        var phoneInput = document.getElementById('phone');
+        var phoneMask = IMask(phoneInput, {
+            mask: '+{7} (000) 000-00-00'
+        });
+        
+        function scrollToOrder() {
+            document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        function placeOrder() {
+            const pizzaSelect = document.getElementById('pizza-select');
+            const address = document.getElementById('address').value;
+            const phone = document.getElementById('phone').value;
+            
+            if (!address || !phone) {
+                alert('Пожалуйста, заполните все поля!');
+                return;
+            }
+            
+            const pizzaName = pizzaSelect.options[pizzaSelect.selectedIndex].text;
+            
+            alert(`Спасибо за заказ!\n\nВы заказали: ${pizzaName}\nАдрес доставки: ${address}\nТелефон: ${phone}\n\nМы свяжемся с вами в течение 5 минут для подтверждения заказа.`);
+            
+            document.getElementById('address').value = '';
+            document.getElementById('phone').value = '';
+            pizzaSelect.selectedIndex = 0;
+        }
+
+    </script>
+</body>
+</html>

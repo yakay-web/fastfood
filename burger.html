@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BurgerHouse - Доставка бургеров</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bad+Script&family=Klee+One:wght@400;600&family=Prosto+One&display=swap">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo-container">
+                <div class="logo">
+                    <div class="logo-pizz">🍔</div>
+                </div>
+                <div class="company-name">
+                    <h1>FastFood</h1>
+                    <p>Сочные бургеры с доставкой</p>
+                </div>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="#menu">Меню</a></li>
+                    <li><a href="#order">Заказать</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="index.html">На главную</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <div class="container">
+        <section id="banner" style="text-align: center; margin-bottom: 40px;">
+            <h2 class="h2-burg">🍔 Доставка сочных бургеров за 30 минут!</h2>
+            <p class="p-burg">Только свежая говядина, авторские соусы и хрустящая булочка. Бесплатная доставка при заказе от 800 ₽</p>
+            <img src="img/burger1.png" alt="" class="pizza-img">
+            <button class="button-b"><a href="#order">Заказать сейчас</a></button>
+        </section>
+        
+        <div class="main-burg">
+            <div class="table-burg">
+                <section id="menu">
+                    <h2>Наше меню</h2>
+                    <p>Выберите свой любимый бургер:</p>
+                    
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Бургер</th>
+                                <th>Состав</th>
+                                <th>Вес</th>
+                                <th>Цена</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Чизбургер</td>
+                                <td>Котлета из говядины, сыр чеддер, салат, помидор, маринованный огурец, соус</td>
+                                <td>280 г</td>
+                                <td>350 руб.</td>
+                            </tr>
+                            <tr>
+                                <td>Бекон-бургер</td>
+                                <td>Двойная котлета, бекон, сыр гауда, карамелизированный лук, BBQ соус</td>
+                                <td>420 г</td>
+                                <td>490 руб.</td>
+                            </tr>
+                            <tr>
+                                <td>Острый халапеньо</td>
+                                <td>Котлета, халапеньо, сыр пепперджек, соус чили, свежий перец</td>
+                                <td>310 г</td>
+                                <td>410 руб.</td>
+                            </tr>
+                            <tr>
+                                <td>Грибной</td>
+                                <td>Котлета, грибы, сыр с плесенью, руккола, трюфельный соус</td>
+                                <td>330 г</td>
+                                <td>470 руб.</td>
+                            </tr>
+                            <tr>
+                                <td>Классический</td>
+                                <td>Котлета, сыр, салат, помидор, лук, маринованный огурец, кетчуп, горчица</td>
+                                <td>260 г</td>
+                                <td>320 руб.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+            </div>
+            
+            <div class="sect-burg">
+                <section id="order" style="margin-bottom: 30px;">
+                    <h2>Заказать бургер</h2>
+                    <p>Заполните форму для заказа:</p>
+                    <div style="margin-top: 20px;">
+                        <div style="margin-bottom: 15px;">
+                            <label for="burger-select">Выберите бургер:</label><br>
+                            <select id="burger-select" class="select">
+                                <option value="cheese">Чизбургер - 350 руб.</option>
+                                <option value="bacon">Бекон-бургер - 490 руб.</option>
+                                <option value="spicy">Острый халапеньо - 410 руб.</option>
+                                <option value="mushroom">Грибной - 470 руб.</option>
+                                <option value="classic">Классический - 320 руб.</option>
+                            </select>
+                        </div>
+                        <div style="margin-bottom: 15px;">
+                            <label for="address">Адрес доставки:</label><br>
+                            <input type="text" id="address" class="inp" placeholder="Введите адрес доставки">
+                        </div>
+                        <div style="margin-bottom: 15px;">
+                            <label for="phone">Телефон:</label><br>
+                            <input type="tel" id="phone" class="inp" placeholder="+7 (___) ___-__-__">
+                        </div>
+                        <button onclick="placeOrder()" style="width: 100%;">Заказать</button>
+                    </div>
+                </section>
+                
+                <section id="about">
+                    <h2>О нас</h2>
+                    <img src="img/burger2.png" alt="" class="pizza-img">
+                    <p>FastFood - это сервис быстрой доставки пиццы, который работает с 2010 года. Мы используем только свежие ингредиенты и готовим каждый бургер с любовью.</p>
+                    <p>Наша доставка работает круглосуточно, 7 дней в неделю. Среднее время доставки - 30 минут.</p>
+                </section>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="footer-container">
+            <div>
+                <h3>FastFood</h3>
+                <p>Сочные бургеры с доставкой</p>
+            </div>
+            <div>
+                <p>Телефон: +7 (495) 777-88-99</p>
+                <p>Email: fastfood@mail.ru</p>
+            </div>
+            <div>
+                <p>© 2026 FastFood.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://unpkg.com/imask"></script>
+    <script>
+        var phoneInput = document.getElementById('phone');
+        var phoneMask = IMask(phoneInput, {
+            mask: '+{7} (000) 000-00-00'
+        });
+
+        function placeOrder() {
+            const burgerSelect = document.getElementById('burger-select');
+            const address = document.getElementById('address').value;
+            const phone = document.getElementById('phone').value;
+            
+            if (!address || !phone) {
+                alert('Пожалуйста, заполните все поля!');
+                return;
+            }
+            
+            const burgerName = burgerSelect.options[burgerSelect.selectedIndex].text;
+            
+            alert(`Спасибо за заказ!\n\nВы заказали: ${burgerName}\nАдрес доставки: ${address}\nТелефон: ${phone}\n\nМы скоро свяжемся с вами!`);
+            
+            document.getElementById('address').value = '';
+            document.getElementById('phone').value = '';
+        }
+    </script>
+</body>
+</html>
